@@ -1,0 +1,21 @@
+# Copy this file to `requirements.local.txt` (gitignored) and uncomment
+# ONE hardware section matching your machine, then install with:
+#   uv pip install -r requirements.local.txt
+#
+# When syncing shared dependencies later, keep local packages with:
+#   uv sync --locked --inexact
+
+# --- Apple Silicon (macOS arm64, MPS backend) ---
+# torch
+
+# --- NVIDIA GPU (Linux/Windows x86_64, CUDA) ---
+# --extra-index-url https://download.pytorch.org/whl/cu128
+# torch
+
+# --- Intel GPU (Lunar Lake / Arc, XPU backend) ---
+# --extra-index-url https://download.pytorch.org/whl/xpu
+# torch
+
+# --- CPU-only (Linux/Windows) ---
+# --extra-index-url https://download.pytorch.org/whl/cpu
+# torch
