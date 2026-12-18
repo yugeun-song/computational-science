@@ -12,15 +12,9 @@ plotting, image/video processing, and 2D/3D animation, managed with `uv`.
 - Mirror `src/` 1:1 under `output/` for generated plots, animations, and data
   (for example, `src/mechanics/dynamics/double_pendulum.py` writes to
   `output/mechanics/dynamics/`). `output/` is gitignored.
-- Follow PEP 8 formatting and linting via `.editorconfig` and `[tool.ruff]` in
-  `pyproject.toml`. Run `python3 lab.py format` and `python3 lab.py check`
+- Follow the coding style and formatting rules in `README.md` ("Coding Style
+  and Formatting"). Run `python3 lab.py format` and `python3 lab.py check`
   before finishing Python edits.
-- Write explicit, procedural C-style control flow and flat functions rather
-  than clever or implicit Pythonic idioms. Use a Pythonic construct only when
-  it directly clarifies the underlying mathematics/logic or is measurably faster
-  (such as NumPy vectorization, Numba `@njit` loops, or faster built-ins).
-- Keep simulation scripts self-contained. Minimize helper scripts and shared
-  common code unless duplication clearly harms maintainability.
 - Keep `pyproject.toml` and `uv.lock` portable across Linux, macOS, and Windows
   (`x86_64` and `arm64`). Never add hardware-specific packages such as PyTorch
   (MPS, CUDA, XPU) to tracked dependency files; manage them locally via

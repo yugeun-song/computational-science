@@ -160,3 +160,7 @@ Code style guidelines for this repository:
 python3 lab.py format        # ruff format . && ruff check --fix .
 python3 lab.py check         # ruff check . && ruff format --check .
 ```
+
+## License
+
+[BSD Zero Clause License (0BSD)](LICENSE).
